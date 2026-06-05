@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jesús Alfredo Grijalva | Full Stack Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- FONDO -->
+    <div class="background">
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <div class="circle circle3"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">JAG</div>
+        <ul>
+            <li><a href="#about">Sobre mí</a></li>
+            <li><a href="#skills">Tecnologías</a></li>
+            <li><a href="#languages">Lenguajes</a></li>
+            <li><a href="#projects">Proyectos</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">🚀 Disponible para nuevos proyectos</span>
+
+            <h1>
+                Jesús Alfredo <br>
+                <span>Grijalva</span>
+            </h1>
+
+            <h2>Ingeniero en Sistemas · Full Stack Developer</h2>
+
+            <p>
+                Apasionado por el desarrollo web, los videojuegos y la tecnología.
+                Construyo aplicaciones modernas, APIs robustas y sistemas empresariales.
+                Siempre listo para el siguiente reto.
+            </p>
+
+            <div class="hero-meta">
+                <span>📍 México</span>
+                <span>💼 Disponible</span>
+                <span>⭐ Full Stack · Videojuegos · Hardware</span>
+            </div>
+
+            <div class="buttons">
+                <a href="#projects" class="btn-primary">Ver Proyectos</a>
+                <a href="#" class="btn-secondary">Descargar CV</a>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3>15+</h3>
+                    <span>Proyectos</span>
+                </div>
+                <div class="stat">
+                    <h3>1000+</h3>
+                    <span>Horas Código</span>
+                </div>
+                <div class="stat">
+                    <h3>10+</h3>
+                    <span>Tecnologías</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-card">
+
+                <input type="file" id="avatarInput" accept="image/*" hidden>
+
+                <div class="avatar-wrapper" id="avatarWrapper" title="Clic para cambiar foto">
+                    <img src="img/perfil.png" alt="Perfil" id="profileImg">
+                    <div class="avatar-overlay">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        <span>Cambiar foto</span>
+                    </div>
+                </div>
+
+                <h3>Jesús Alfredo</h3>
+                <p>Full Stack Developer</p>
+
+                <div class="status">
+                    <span></span>
+                    Disponible
+                </div>
+
+                <!-- Badge hackatón -->
+                <div class="badge-hackaton">
+                    🏆 Hackathon · Ayuda a la Sociedad
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="about" class="section">
+
+        <h2 class="title">Sobre mí</h2>
+
+        <!-- Bio personal -->
+        <div class="bio-block">
+            <p>
+                Soy <strong>Ingeniero en Sistemas</strong> con una gran pasión por los videojuegos y el desarrollo web.
+                Me encanta crear experiencias digitales desde cero — ya sea una app web, una API, un juego
+                o mantener el hardware que lo hace todo funcionar. Participé en una
+                <strong>Hackathon de ayuda a la sociedad</strong> donde fui reconocido por mi contribución.
+                Siempre buscando aprender, construir y compartir.
+            </p>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-card">
+                <h3>👨‍💻 Desarrollo Web</h3>
+                <p>
+                    Construcción de aplicaciones modernas
+                    enfocadas en rendimiento, experiencia
+                    de usuario y escalabilidad.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3>⚙️ Backend & APIs</h3>
+                <p>
+                    Desarrollo de APIs y lógica de negocio
+                    usando Python, Flask y PostgreSQL.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3>🎮 Videojuegos</h3>
+                <p>
+                    Gamer apasionado y desarrollador de videojuegos.
+                    Conozco consolas, hardware y el mundo del gaming
+                    desde adentro.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3>🔧 Hardware & Mantenimiento</h3>
+                <p>
+                    Mantenimiento de equipos de cómputo, reparación,
+                    ensamble y trabajo con microcontroladores
+                    como Arduino y ESP32.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3>🚀 Optimización</h3>
+                <p>
+                    Sistemas preparados para crecer y
+                    soportar múltiples usuarios con
+                    arquitectura limpia y escalable.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3>🏆 Reconocimiento</h3>
+                <p>
+                    Participación reconocida en Hackathon
+                    de soluciones para la sociedad, demostrando
+                    trabajo en equipo y resolución de problemas reales.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TECNOLOGIAS -->
+    <section id="skills">
+        <div class="section">
+
+            <h2 class="title">Tecnologías</h2>
+
+            <!-- Categoría: Web & Backend -->
+            <p class="skills-category-label">🌐 Web &amp; Backend</p>
+            <div class="skills">
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Python</div>
+                <div class="skill">Flask</div>
+                <div class="skill">Laravel</div>
+                <div class="skill">PHP</div>
+                <div class="skill">PostgreSQL</div>
+                <div class="skill">Git</div>
+                <div class="skill">Linux</div>
+            </div>
+
+            <!-- Categoría: Hardware & Microcontroladores -->
+            <p class="skills-category-label">🔧 Hardware &amp; Microcontroladores</p>
+            <div class="skills">
+                <div class="skill sk-orange">Arduino</div>
+                <div class="skill sk-orange">ESP32</div>
+                <div class="skill sk-orange">Raspberry Pi</div>
+                <div class="skill sk-orange">Electrónica Básica</div>
+                <div class="skill sk-orange">Sensores &amp; Actuadores</div>
+                <div class="skill sk-orange">Mantenimiento PC</div>
+                <div class="skill sk-orange">Ensamble de Equipos</div>
+                <div class="skill sk-orange">Diagnóstico de Hardware</div>
+            </div>
+
+            <!-- Categoría: Gaming & Entretenimiento -->
+            <p class="skills-category-label">🎮 Gaming &amp; Entretenimiento</p>
+            <div class="skills">
+                <div class="skill sk-pink">Consolas PlayStation</div>
+                <div class="skill sk-pink">Xbox</div>
+                <div class="skill sk-pink">Nintendo</div>
+                <div class="skill sk-pink">PC Gaming</div>
+                <div class="skill sk-pink">Desarrollo de Videojuegos</div>
+                <div class="skill sk-pink">Game Design</div>
+                <div class="skill sk-pink">Godot Engine</div>
+                <div class="skill sk-pink">Unity Básico</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LENGUAJES DE PROGRAMACION -->
+    <section id="languages" class="section">
+
+        <h2 class="title">Lenguajes que domino</h2>
+
+        <div class="languages-grid">
+
+            <div class="lang-card" data-lang="python">
+                <div class="lang-icon">🐍</div>
+                <h3>Python</h3>
+                <div class="lang-bar"><div class="lang-fill" style="width:90%"></div></div>
+                <p>
+                    Mi lenguaje principal. Lo uso para backend con Flask,
+                    scripts de automatización, APIs REST y análisis de datos.
+                    Gran parte de mis proyectos están construidos sobre Python.
+                </p>
+                <div class="lang-tags">
+                    <span>Flask</span><span>Automatización</span><span>APIs</span>
+                </div>
+            </div>
+
+            <div class="lang-card" data-lang="java">
+                <div class="lang-icon">☕</div>
+                <h3>Java</h3>
+                <div class="lang-bar"><div class="lang-fill" style="width:75%"></div></div>
+                <p>
+                    Sólida base en Java orientado a objetos.
+                    Desarrollo de aplicaciones de escritorio y lógica
+                    de negocio robusta en entornos empresariales.
+                </p>
+                <div class="lang-tags">
+                    <span>POO</span><span>Desktop</span><span>Lógica</span>
+                </div>
+            </div>
+
+            <div class="lang-card" data-lang="js">
+                <div class="lang-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <div class="lang-bar"><div class="lang-fill" style="width:85%"></div></div>
+                <p>
+                    Frontend dinámico, manipulación del DOM,
+                    lógica de interfaz y consumo de APIs.
+                    Clave en todos mis proyectos web.
+                </p>
+                <div class="lang-tags">
+                    <span>DOM</span><span>Fetch API</span><span>ES6+</span>
+                </div>
+            </div>
+
+            <div class="lang-card" data-lang="postgres">
+                <div class="lang-icon">🐘</div>
+                <h3>PostgreSQL</h3>
+                <div class="lang-bar"><div class="lang-fill" style="width:80%"></div></div>
+                <p>
+                    Diseño y gestión de bases de datos relacionales.
+                    Consultas complejas, relaciones entre tablas
+                    y optimización de queries para producción.
+                </p>
+                <div class="lang-tags">
+                    <span>SQL</span><span>Relacional</span><span>Queries</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="projects" class="section">
+
+        <h2 class="title">Proyectos Destacados</h2>
+
+        <div class="projects">
+
+            <div class="project">
+                <div class="project-image" id="proj-vialock">
+                    <span class="proj-label">VIALOCK</span>
+                    <label class="proj-img-btn" title="Cambiar imagen del proyecto">
+                        <input type="file" accept="image/*" class="proj-img-input" data-target="proj-vialock">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </label>
+                </div>
+                <div class="project-info">
+                    <h3>Sistema Vialock</h3>
+                    <p>Plataforma para gestión vehicular, control de conductores y documentos.</p>
+                    <div class="tech">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-image" id="proj-api">
+                    <span class="proj-label">API</span>
+                    <label class="proj-img-btn" title="Cambiar imagen del proyecto">
+                        <input type="file" accept="image/*" class="proj-img-input" data-target="proj-api">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </label>
+                </div>
+                <div class="project-info">
+                    <h3>Random User API</h3>
+                    <p>API generadora de usuarios falsos desarrollada para prácticas backend.</p>
+                    <div class="tech">
+                        <span>Laravel</span>
+                        <span>PHP</span>
+                    </div>
+                    <a href="https://random-user-1-hh9v.onrender.com/" target="_blank" class="btn-project">
+                        Ver proyecto →
+                    </a>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-image" id="proj-omnifun">
+                    <span class="proj-label">OMNIFUN</span>
+                    <label class="proj-img-btn" title="Cambiar imagen del proyecto">
+                        <input type="file" accept="image/*" class="proj-img-input" data-target="proj-omnifun">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </label>
+                </div>
+                <div class="project-info">
+                    <h3>OMNIFUN</h3>
+                    <p>Tienda de videojuegos online con catálogo, carrito de compras y gestión de inventario.</p>
+                    <div class="tech">
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>JavaScript</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="section">
+
+        <h2 class="title">Contacto</h2>
+
+        <p class="contact-sub">
+            ¿Tienes un proyecto en mente? Encuéntrame en mis redes.
+        </p>
+
+        <div class="social-grid">
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/jesús-alfredo-grijalva-41819b413" target="_blank" class="social-card" data-color="#0a66c2">
+                <div class="social-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                </div>
+                <span>LinkedIn</span>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/Alfredo-002" target="_blank" class="social-card" data-color="#ffffff">
+                <div class="social-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                    </svg>
+                </div>
+                <span>GitHub</span>
+            </a>
+
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@pillygames69" target="_blank" class="social-card" data-color="#ff0000">
+                <div class="social-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                </div>
+                <span>YouTube</span>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://instagram.com/" target="_blank" class="social-card" data-color="#e1306c">
+                <div class="social-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                    </svg>
+                </div>
+                <span>Instagram</span>
+            </a>
+
+            <!-- Twitter / X -->
+            <a href="https://twitter.com/" target="_blank" class="social-card" data-color="#1d9bf0">
+                <div class="social-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.259 5.63L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                </div>
+                <span>Twitter / X</span>
+            </a>
+
+        </div>
+
+        <a href="mailto:pillielcrack@gmail.com" class="contact-email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            pillielcrack@gmail.com
+        </a>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
